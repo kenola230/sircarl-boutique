@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sir Carl Boutique · Coming Soon</title>
-<meta name="description" content="Sir Carl Boutique: refined grooming for the modern gentleman. Coming soon.">
+<meta name="description" content="Sir Carl Boutique: fine accessories for the modern gentleman. Coming soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -43,6 +43,17 @@
   @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
   .glow { position: fixed; z-index: 0; right: 6vw; bottom: -12vh; width: 46vw; height: 40vh; border-radius: 50%;
     background: radial-gradient(closest-side, rgba(74,163,255,.35), transparent); filter: blur(30px); pointer-events: none; }
+  .signup { margin: 34px 0 0; max-width: 460px; }
+  .signup label { display: block; margin: 0 0 10px; font-weight: 600; font-size: 16px; }
+  .signup .row { display: flex; flex-wrap: wrap; gap: 10px; }
+  .signup input[type=email] { flex: 1 1 200px; min-width: 0; height: 48px; padding: 0 16px; font: 16px Inter, system-ui, sans-serif; color: var(--text); background: rgba(11,19,48,.85); border: 1px solid #5d6b98; border-radius: 8px; }
+  .signup input::placeholder { color: #929cbd; }
+  .signup button { height: 48px; padding: 0 22px; font: 600 16px Inter, system-ui, sans-serif; color: var(--ink); background: var(--teal); border: 0; border-radius: 8px; cursor: pointer; }
+  .signup button:hover { background: #a9fbe9; }
+  .signup input:focus-visible, .signup button:focus-visible { outline: 2px solid var(--lav); outline-offset: 2px; }
+  .signup .hp { display: none; }
+  .signup .note { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
+  footer a { color: var(--teal); }
   footer { position: relative; font-size: 13px; color: #7d87a6; }
   @media (max-width: 860px) {
     main { grid-template-rows: auto auto auto auto; }
@@ -58,13 +69,24 @@
 <main>
   <header><span>Sir Carl Boutique</span><nav><a href="/about/">About</a></nav></header>
   <section class="copy">
-    <p class="eyebrow">Grooming for the modern gentleman</p>
+    <p class="eyebrow">Fine accessories for the modern gentleman</p>
     <h1>Coming<em>soon.</em></h1>
-    <p class="line">A house of fine grooming for gentlemen who take their beard, their kit and their signature scent seriously. The doors open shortly.</p>
+    <p class="line">A house of fine accessories for gentlemen who like to look sharp. The doors open soon.</p>
     <p class="sig">Sir Carl is preparing the shop.</p>
+    <form class="signup" action="https://formsubmit.co/sircarlboutique@gmail.com" method="POST">
+      <label for="email">Be first to know when the doors open</label>
+      <div class="row">
+        <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        <button type="submit">Notify me</button>
+      </div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New signup: Sir Carl Boutique">
+      <input type="hidden" name="_next" value="https://sircarlboutique.com/thanks/">
+      <p class="note">We'll only use your email for news about the shop. Sent to us through FormSubmit.</p>
+    </form>
   </section>
   <div class="mascot"><video src="sircarl-dance.mp4" poster="sircarl-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Sir Carl, the boutique's gentleman mascot, dancing with his cane in a black tuxedo and blue waistcoat"></video></div>
-  <footer>© 2026 Sir Carl Boutique · sircarlboutique.com</footer>
+  <footer>© 2026 Sir Carl Boutique · <a href="mailto:sircarlboutique@gmail.com">Write to Sir Carl</a></footer>
 </main>
 </body>
 </html>
